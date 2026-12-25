@@ -5,6 +5,7 @@ import java.io.IOException;
 
 import ru.r2cloud.jradio.util.StreamUtils;
 
+// 4.1.3.2 in CCSDS 133.0-B-1
 public class SecondaryHeader {
 
 	private long timestampSeconds;
