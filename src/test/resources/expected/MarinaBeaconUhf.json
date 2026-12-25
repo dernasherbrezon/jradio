@@ -1,0 +1,37 @@
+{
+  "uhf": {
+    "uptime": 930756,
+    "totalUptime": 14629185,
+    "bootCount": 16,
+    "rfSegmentResetCount": 0,
+    "radioMcuTemp": 27.71,
+    "rfChipTemp": 28.32,
+    "rfPowerAmplifierTemp": 26.31,
+    "digipeaterMessageCount": 144,
+    "lastSenderCallsign": "DL7NDR",
+    "rxDataPackets": 2681,
+    "txDataPackets": 1327589,
+    "rssi": -98.5,
+    "rssiAferPreamble": -96.0
+  },
+  "header": {
+    "destinationAddress": {
+      "callsign": "CQ",
+      "ssid": 0,
+      "extensionBit": 0
+    },
+    "sourceAddress": {
+      "callsign": "OM9MAR",
+      "ssid": 0,
+      "extensionBit": 1
+    },
+    "frameType": "U",
+    "sendSequenceNumber": 0,
+    "receiveSequenceNumber": 0,
+    "uControlType": "UI",
+    "pid": 240
+  },
+  "beginSample": 0,
+  "beginMillis": 0,
+  "endSample": 0
+}
