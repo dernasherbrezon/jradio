@@ -1,0 +1,158 @@
+{
+  "temparature": {
+    "daughterATemp": 193,
+    "payload3v3Temp": 193,
+    "rfAmpTemp": 195
+  },
+  "power": {
+    "atmelPwrCurr": 79,
+    "atmelPwrVolt": 133,
+    "bus3v3Curr": 146,
+    "bus3v3Volt": 104,
+    "payload3v3Curr": 7,
+    "payload3v3Volt": 109,
+    "payload5v0Curr": 0,
+    "payload5v0Volt": 0,
+    "rfAmpCurr": 0,
+    "rfAmpVolt": 0
+  },
+  "negX": {
+    "solar1Volt": 28,
+    "solar1Curr": -1,
+    "solar2Volt": 129,
+    "solar2Curr": 0,
+    "solar3Volt": 106,
+    "solar3Curr": 0,
+    "sideTemp": 163
+  },
+  "posX": {
+    "solar1Volt": 136,
+    "solar1Curr": 2,
+    "solar2Volt": 136,
+    "solar2Curr": 2,
+    "solar3Volt": 101,
+    "solar3Curr": -1,
+    "sideTemp": 255
+  },
+  "negY": {
+    "solar1Volt": 28,
+    "solar1Curr": -1,
+    "solar2Volt": 128,
+    "solar2Curr": -1,
+    "solar3Volt": 0,
+    "solar3Curr": 0,
+    "sideTemp": 175
+  },
+  "posY": {
+    "solar1Volt": 28,
+    "solar1Curr": -1,
+    "solar2Volt": 28,
+    "solar2Curr": -1,
+    "solar3Volt": 28,
+    "solar3Curr": -1,
+    "sideTemp": 203
+  },
+  "negZTemp": 0,
+  "flightSoftwareTelem": {
+    "userCpuTime": 58909,
+    "niceCpuTime": 34,
+    "sysCpuTime": 33302,
+    "idleCpuTime": 628709,
+    "processes": 30,
+    "procsRunning": 9790,
+    "procsBlocked": 2141,
+    "memFree": 2484,
+    "memBuffered": 44,
+    "memCached": 36288,
+    "vmallocTotal": 964608,
+    "vmallocUsed": 271856,
+    "dirDataFreeBytes": 269160,
+    "dirSdcardFreeBytes": 3773568,
+    "loBytes": 2516843,
+    "loPackets": 23747,
+    "nandErasures": 190,
+    "load1min": 23,
+    "load5min": 6,
+    "load15min": 3,
+    "beaconCount": 900,
+    "rtc": 1285898878,
+    "bootTime": 0,
+    "longDurCounter": 28
+  },
+  "commsParameters": {
+    "rxPackets": 0,
+    "txPackets": 0,
+    "rxBytes": 0,
+    "txBytes": 196608,
+    "callsign0": {
+      "callsign": "N6CP",
+      "ssidNum": 1,
+      "lastRx": 0
+    },
+    "callsign1": {
+      "callsign": "",
+      "ssidNum": 0,
+      "lastRx": 0
+    },
+    "callsign2": {
+      "callsign": "",
+      "ssidNum": 0,
+      "lastRx": 0
+    }
+  },
+  "carp": {
+    "carpB3v3Volt": 56,
+    "carpB3v3Curr": 0,
+    "carpB1v8Volt": 0,
+    "carpB1v8Curr": 0,
+    "carpBEventCount": 0,
+    "carpBLatchCount": 0,
+    "pibTempIntern": 255,
+    "pibTempExtern": 255
+  },
+  "owl": {
+    "owlLatestRadioCfg": 0,
+    "owlLastRxActionCmd": 0,
+    "owlRssiLatest": 0,
+    "owlSnrLatest": 0,
+    "owlVarByte1": 0,
+    "owlVarByte2": 0,
+    "owlVarByte3": 0,
+    "owlVarByte4": 0
+  },
+  "imuData": {
+    "accelX": -1,
+    "accelY": 2,
+    "accelZ": -3,
+    "gyroX": 7,
+    "gyroY": 5,
+    "gyroZ": -2,
+    "magX": -32,
+    "magY": -9,
+    "magZ": -6
+  },
+  "camera": {
+    "pictureCount": 0,
+    "thumbnailCount": 1
+  },
+  "header": {
+    "destinationAddress": {
+      "callsign": "N6CP",
+      "ssid": 1,
+      "extensionBit": 0
+    },
+    "sourceAddress": {
+      "callsign": "KK6HIT",
+      "ssid": 6,
+      "extensionBit": 1
+    },
+    "frameType": "U",
+    "sendSequenceNumber": 0,
+    "receiveSequenceNumber": 0,
+    "uControlType": "UI",
+    "pid": 204
+  },
+  "beginSample": 0,
+  "beginMillis": 0,
+  "endSample": 0
+}
