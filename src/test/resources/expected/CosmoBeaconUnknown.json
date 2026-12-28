@@ -1,0 +1,77 @@
+{
+  "primaryHeader": {
+    "packetVersion": 0,
+    "packetType": 0,
+    "secondaryHeader": true,
+    "applicationProcessId": 33,
+    "sequenceFlag": 3,
+    "sequenceCount": 86,
+    "packetDataLength": 45
+  },
+  "secondaryHeader": {
+    "timestampSeconds": 851802226,
+    "subSeconds": 2
+  },
+  "header": {
+    "destinationAddress": {
+      "callsign": "LASP",
+      "ssid": 0,
+      "extensionBit": 0
+    },
+    "sourceAddress": {
+      "callsign": "COSMO",
+      "ssid": 0,
+      "extensionBit": 1
+    },
+    "frameType": "U",
+    "sendSequenceNumber": 0,
+    "receiveSequenceNumber": 0,
+    "uControlType": "UI",
+    "pid": 240
+  },
+  "payload": [
+    -47,
+    24,
+    -77,
+    61,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    29,
+    91,
+    0,
+    1,
+    82,
+    7,
+    0,
+    0,
+    0,
+    0,
+    70,
+    78,
+    63,
+    32,
+    0,
+    47,
+    4,
+    0,
+    0,
+    0,
+    17,
+    -101,
+    27,
+    -110,
+    91,
+    5
+  ],
+  "beginSample": 0,
+  "beginMillis": 0,
+  "endSample": 0
+}

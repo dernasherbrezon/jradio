@@ -671,6 +671,11 @@ jradio has lots of built-in satellite decoders. Some of them have non standard d
 			<td>68458</td>
 			<td>ru.r2cloud.jradio.cp16.Cp16Beacon</td>
 		</tr>
+		<tr>
+			<td>COSMO</td>
+			<td>68460</td>
+			<td>ru.r2cloud.jradio.cosmo.CosmoBeacon</td>
+		</tr>
 	</tbody>
 </table>
   
