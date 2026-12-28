@@ -1,0 +1,31 @@
+{
+  "atr": {
+    "uptime": 0,
+    "uptimeTot": 0,
+    "resetCount": 0,
+    "rssi": 0,
+    "rxPacketCount": 0,
+    "tempMcu": 0.0,
+    "tempBoard": 0.0
+  },
+  "header": {
+    "destinationAddress": {
+      "callsign": "CQ",
+      "ssid": 0,
+      "extensionBit": 0
+    },
+    "sourceAddress": {
+      "callsign": "OK0KST",
+      "ssid": 0,
+      "extensionBit": 1
+    },
+    "frameType": "U",
+    "sendSequenceNumber": 0,
+    "receiveSequenceNumber": 0,
+    "uControlType": "UI",
+    "pid": 240
+  },
+  "beginSample": 0,
+  "beginMillis": 0,
+  "endSample": 0
+}

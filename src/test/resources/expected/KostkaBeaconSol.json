@@ -1,0 +1,34 @@
+{
+  "sol": {
+    "tempXp": 5.25,
+    "tempXn": -255.0,
+    "tempYp": 22.5,
+    "tempYn": 11.94,
+    "tempZp": 30.44,
+    "voltXp": -0.28706,
+    "voltXn": -0.21075,
+    "voltYp": -0.10013,
+    "voltYn": 1.79325,
+    "voltZp": 2.72381
+  },
+  "header": {
+    "destinationAddress": {
+      "callsign": "CQ",
+      "ssid": 0,
+      "extensionBit": 0
+    },
+    "sourceAddress": {
+      "callsign": "OK0KST",
+      "ssid": 0,
+      "extensionBit": 1
+    },
+    "frameType": "U",
+    "sendSequenceNumber": 0,
+    "receiveSequenceNumber": 0,
+    "uControlType": "UI",
+    "pid": 240
+  },
+  "beginSample": 0,
+  "beginMillis": 0,
+  "endSample": 0
+}

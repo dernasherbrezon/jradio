@@ -1,0 +1,40 @@
+{
+  "eps": {
+    "uptime": 3659543,
+    "uptimeTot": 14962368,
+    "resetCount": 2,
+    "tempBoard": 36864,
+    "tempBat": 36195,
+    "batCharge": 420,
+    "batIn": 16734,
+    "batOut": 228,
+    "unreg": 0,
+    "ch1": 0,
+    "ch2": 82,
+    "ch3": 0,
+    "ch4": 15,
+    "ch5": 0,
+    "ch6": 84,
+    "gndWdtTimeout": 339341
+  },
+  "header": {
+    "destinationAddress": {
+      "callsign": "CQ",
+      "ssid": 0,
+      "extensionBit": 0
+    },
+    "sourceAddress": {
+      "callsign": "OK0KST",
+      "ssid": 0,
+      "extensionBit": 1
+    },
+    "frameType": "U",
+    "sendSequenceNumber": 0,
+    "receiveSequenceNumber": 0,
+    "uControlType": "UI",
+    "pid": 240
+  },
+  "beginSample": 0,
+  "beginMillis": 0,
+  "endSample": 0
+}

@@ -1,0 +1,37 @@
+{
+  "mrg": {
+    "uptime": 2297039,
+    "uptimeTot": 15046983,
+    "resetCount": 4,
+    "rfResetCount": 0,
+    "tempMcu": 1839,
+    "tempRf": 1823,
+    "tempPa": 1737,
+    "digipeaterCount": 31,
+    "lastDigipeater": "IV3ZXF",
+    "rxPacketCount": 15978,
+    "txPacketCount": 1647119,
+    "actRssi": -88,
+    "dcdRssi": -77
+  },
+  "header": {
+    "destinationAddress": {
+      "callsign": "CQ",
+      "ssid": 0,
+      "extensionBit": 0
+    },
+    "sourceAddress": {
+      "callsign": "OK0KST",
+      "ssid": 0,
+      "extensionBit": 1
+    },
+    "frameType": "U",
+    "sendSequenceNumber": 0,
+    "receiveSequenceNumber": 0,
+    "uControlType": "UI",
+    "pid": 240
+  },
+  "beginSample": 0,
+  "beginMillis": 0,
+  "endSample": 0
+}

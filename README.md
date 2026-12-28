@@ -661,6 +661,11 @@ jradio has lots of built-in satellite decoders. Some of them have non standard d
 			<td>69911</td>
 			<td>ru.r2cloud.jradio.suchai4.Suchai4Beacon</td>
 		</tr>
+		<tr>
+			<td>KOSTKA</td>
+			<td>69935</td>
+			<td>ru.r2cloud.jradio.kostka.KostkaBeacon</td>
+		</tr>
 	</tbody>
 </table>
   
