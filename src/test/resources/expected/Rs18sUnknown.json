@@ -1,0 +1,25 @@
+{
+  "header": {
+    "destinationAddress": {
+      "callsign": "R0QBG",
+      "ssid": 0,
+      "extensionBit": 0
+    },
+    "sourceAddress": {
+      "callsign": "RS18S",
+      "ssid": 1,
+      "extensionBit": 1
+    },
+    "frameType": "I",
+    "sendSequenceNumber": 0,
+    "receiveSequenceNumber": 0,
+    "pid": 240
+  },
+  "payload": [
+    89,
+    66
+  ],
+  "beginSample": 0,
+  "beginMillis": 0,
+  "endSample": 0
+}

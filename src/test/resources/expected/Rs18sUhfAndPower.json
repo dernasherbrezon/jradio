@@ -1,0 +1,65 @@
+{
+  "uhfBeacon": {
+    "temperatureAmplifier": 8,
+    "temperatureUhf": 4,
+    "rssiRx": 255,
+    "rssiIdle": 111,
+    "pf": 33,
+    "pb": 14,
+    "resetCounter": 0,
+    "flags": 30,
+    "time": 1798565560,
+    "uptime": 97592,
+    "rxBitrate": 2400,
+    "current": 39,
+    "voltage": 7916,
+    "numActiveSchedules": 0,
+    "backupScheduleActive": false,
+    "resetDuringSchedule": false
+  },
+  "powerTelemetry": {
+    "usb1": 5075,
+    "usb2": 4958,
+    "usb3": 5027,
+    "isb1": 388,
+    "isb2": 296,
+    "isb3": 52,
+    "iab": 267,
+    "ich1": 8,
+    "ich2": 36,
+    "ich3": 0,
+    "ich4": 17,
+    "temperatureBattery1": 1.62,
+    "temperatureBattery2": 0.43,
+    "temperatureBattery3": 0.68,
+    "temperatureBattery4": 0.81,
+    "flags1": 48,
+    "flags2": 176,
+    "flags3": 4,
+    "reserved1": 0,
+    "uab": 7868,
+    "telemetryCounter": 125273,
+    "time": 1519830377,
+    "resetCounter": 240,
+    "flags": 4
+  },
+  "header": {
+    "destinationAddress": {
+      "callsign": "R0QBG",
+      "ssid": 0,
+      "extensionBit": 0
+    },
+    "sourceAddress": {
+      "callsign": "RS18S",
+      "ssid": 1,
+      "extensionBit": 1
+    },
+    "frameType": "I",
+    "sendSequenceNumber": 0,
+    "receiveSequenceNumber": 0,
+    "pid": 240
+  },
+  "beginSample": 0,
+  "beginMillis": 0,
+  "endSample": 0
+}
