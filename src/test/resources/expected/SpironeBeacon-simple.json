@@ -1,0 +1,47 @@
+{
+  "cspHeader": {
+    "priority": "CSP_PRIO_HIGH",
+    "source": 1,
+    "destination": 10,
+    "sourcePort": 58,
+    "destinationPort": 10,
+    "ffrag": false,
+    "fhmac": false,
+    "fxtea": false,
+    "frdp": false,
+    "fcrc32": false
+  },
+  "simpleBeacon": {
+    "firmwareVersion": 2,
+    "satelliteTime": "Dec 26, 2026, 10:47:08 PM",
+    "positioningFlag": "TLE",
+    "positionX": 0,
+    "positionY": 0,
+    "positionZ": 0,
+    "velocityX": -1082130432,
+    "velocityY": 0,
+    "velocityZ": 0,
+    "batteryMode": "NOMINAL",
+    "batteryVoltage": 8293
+  },
+  "header": {
+    "destinationAddress": {
+      "callsign": "6K0FX",
+      "ssid": 0,
+      "extensionBit": 0
+    },
+    "sourceAddress": {
+      "callsign": "6K0FX",
+      "ssid": 0,
+      "extensionBit": 1
+    },
+    "frameType": "U",
+    "sendSequenceNumber": 0,
+    "receiveSequenceNumber": 0,
+    "uControlType": "UI",
+    "pid": 240
+  },
+  "beginSample": 0,
+  "beginMillis": 0,
+  "endSample": 0
+}
