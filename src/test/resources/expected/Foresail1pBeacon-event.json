@@ -1,0 +1,46 @@
+{
+  "pusHeader": {
+    "packetId": 2868,
+    "sequence": 2868,
+    "length": 13,
+    "secondaryHeader": 16,
+    "serviceType": 4,
+    "serviceSubtype": 3
+  },
+  "event": {
+    "timestamp": 1798626482,
+    "rid": 2018,
+    "info": [
+      -106,
+      0,
+      0,
+      0
+    ]
+  },
+  "auth": [
+    29,
+    77,
+    -74,
+    -47
+  ],
+  "header": {
+    "protocolVersion": 12,
+    "identity": "OH2F1S",
+    "vc": 0,
+    "arqOn": false,
+    "authenticated": true,
+    "crc": false,
+    "sequenceControl": 0,
+    "sequenceNumber": 44265,
+    "extensions": [
+      68,
+      0,
+      -6,
+      0,
+      -86
+    ]
+  },
+  "beginSample": 0,
+  "beginMillis": 0,
+  "endSample": 0
+}

@@ -1,0 +1,79 @@
+{
+  "pusHeader": {
+    "packetId": 2868,
+    "sequence": 2868,
+    "length": 86,
+    "secondaryHeader": 16,
+    "serviceType": 3,
+    "serviceSubtype": 5
+  },
+  "adcsHousekeeping": {
+    "timestamp": 1798633641,
+    "determinationMode": 0,
+    "controlMode": 1,
+    "mjd": 61404.52,
+    "positionX": 2044.5172,
+    "positionY": 5035.6465,
+    "positionZ": 4220.3813,
+    "velocityX": -0.56170696,
+    "velocityY": -4.749265,
+    "velocityZ": 5.92203,
+    "estimatedAttitudeCompressedQuaternion": {
+      "low": 2148008064,
+      "high": 12,
+      "q1": 2048,
+      "q2": 2048,
+      "q3": 2048,
+      "q4Index": 3,
+      "q4Sign": 0
+    },
+    "estimatedAngularRateX": 0.0,
+    "estimatedAngularRateY": 0.0,
+    "estimatedAngularRateZ": 0.0,
+    "estimatedMagnetometerBiasX": 0.0,
+    "estimatedMagnetometerBiasY": 0.0,
+    "estimatedMagnetometerBiasZ": 0.0,
+    "estimatedGyroBiasX": 0.0,
+    "estimatedGyroBiasY": 0.0,
+    "estimatedGyroBiasZ": 0.0,
+    "attitudeVariance": 0.5,
+    "angularVelocityVariance": 0.009,
+    "magBiasVariance": 0.1,
+    "gyroBiasVariance": 0.009,
+    "magnetometerMeasurementX": 2400.0,
+    "magnetometerMeasurementY": 2130.0,
+    "magnetometerMeasurementZ": 448.0,
+    "gyroscopeMeasurementX": 0.012,
+    "gyroscopeMeasurementY": 0.008,
+    "gyroscopeMeasurementZ": 0.037,
+    "sunVectorMeasurementX": 0.0,
+    "sunVectorMeasurementY": 0.0,
+    "sunVectorMeasurementZ": 0.0
+  },
+  "auth": [
+    97,
+    -76,
+    -75,
+    76
+  ],
+  "header": {
+    "protocolVersion": 12,
+    "identity": "OH2F1S",
+    "vc": 1,
+    "arqOn": false,
+    "authenticated": true,
+    "crc": false,
+    "sequenceControl": 0,
+    "sequenceNumber": 63267,
+    "extensions": [
+      68,
+      0,
+      -6,
+      0,
+      -114
+    ]
+  },
+  "beginSample": 0,
+  "beginMillis": 0,
+  "endSample": 0
+}

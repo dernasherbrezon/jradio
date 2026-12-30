@@ -1,0 +1,54 @@
+{
+  "repeater": {
+    "header": {
+      "destinationAddress": {
+        "callsign": "ALL",
+        "ssid": 0,
+        "extensionBit": 0
+      },
+      "sourceAddress": {
+        "callsign": "DL7NDR",
+        "ssid": 0,
+        "extensionBit": 0
+      },
+      "repeaterAddress": {
+        "callsign": "OH2F1S",
+        "ssid": 11,
+        "extensionBit": 1
+      },
+      "frameType": "U",
+      "sendSequenceNumber": 0,
+      "receiveSequenceNumber": 0,
+      "uControlType": "UI",
+      "pid": 240
+    },
+    "payload": "-.-. --.-",
+    "fcs": 19709
+  },
+  "frameCrc": [
+    28,
+    35,
+    117,
+    8
+  ],
+  "header": {
+    "protocolVersion": 12,
+    "identity": "OH2F1S",
+    "vc": 3,
+    "arqOn": false,
+    "authenticated": false,
+    "crc": true,
+    "sequenceControl": 0,
+    "sequenceNumber": 1644,
+    "extensions": [
+      68,
+      0,
+      -6,
+      0,
+      -102
+    ]
+  },
+  "beginSample": 0,
+  "beginMillis": 0,
+  "endSample": 0
+}

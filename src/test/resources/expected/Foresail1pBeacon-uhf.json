@@ -1,0 +1,65 @@
+{
+  "pusHeader": {
+    "packetId": 2868,
+    "sequence": 2868,
+    "length": 63,
+    "secondaryHeader": 16,
+    "serviceType": 3,
+    "serviceSubtype": 4
+  },
+  "uhfHousekeeping": {
+    "timestamp": 1798633641,
+    "uptime": 162015,
+    "bootcount": 171,
+    "fdirCounter": 3,
+    "mcuWdResetCount": 1,
+    "mbeCount": 0,
+    "busSyncErrors": 0,
+    "busLenErrors": 0,
+    "busCrcErrors": 0,
+    "busReceiveTimeouts": 1,
+    "totalTxFrames": 12115,
+    "totalRxFrames": 0,
+    "totalHamTxFrames": 0,
+    "totalHamRxFrames": 0,
+    "hardwareSideABootcount": 26029,
+    "hardwareSideBBootcount": 26033,
+    "side": 0,
+    "symbolRateRx": "GFSK_9600",
+    "symbolRateTx": "GFSK_9600",
+    "myWindowLength": 250,
+    "peerWindowLength": 250,
+    "mcuTemperature": 65,
+    "paTemperature": 56,
+    "backgroundRssi": -137,
+    "backgroundMaxRssi": -40,
+    "lastRssi": 0,
+    "lastFreqOffset": 0
+  },
+  "auth": [
+    -94,
+    42,
+    69,
+    126
+  ],
+  "header": {
+    "protocolVersion": 12,
+    "identity": "OH2F1S",
+    "vc": 1,
+    "arqOn": false,
+    "authenticated": true,
+    "crc": false,
+    "sequenceControl": 0,
+    "sequenceNumber": 63268,
+    "extensions": [
+      68,
+      0,
+      -6,
+      0,
+      4
+    ]
+  },
+  "beginSample": 0,
+  "beginMillis": 0,
+  "endSample": 0
+}
