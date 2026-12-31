@@ -1,0 +1,15 @@
+{
+  "frameType": 235,
+  "counter": 35,
+  "timestamp": 1798268940000,
+  "satelliteId": 23,
+  "orbitTimestamp": 1798268938000,
+  "orbit": {
+    "semiMajorAxis": 7191358.5,
+    "eccentricity": 0.000964225503,
+    "inclination": 50.0995026,
+    "raan": 63.9628906,
+    "argumentOfPerigee": 173.987442,
+    "meanAnomaly": 308.027679
+  }
+}
