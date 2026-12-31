@@ -567,9 +567,14 @@ jradio has lots of built-in satellite decoders. Some of them have non standard d
 			<td>ru.r2cloud.jradio.rs18s.Rs18sBeacon</td>
 		</tr>
 		<tr>
-			<td>FOSSASAT-2E</td>
+			<td>FOSSASAT-2E19, FOSSASAT-2E27</td>
 			<td>62676</td>
-			<td>ru.r2cloud.jradio.fossasat.FossaSatBeacon</td>
+			<td>ru.r2cloud.jradio.fossasat.FossaSat2e27Beacon</td>
+		</tr>
+		<tr>
+			<td>FOSSASAT-2E21, FOSSASAT-2E26</td>
+			<td>64536, 69899</td>
+			<td>ru.r2cloud.jradio.fossasat.FossaSat2e21Beacon</td>
 		</tr>
 		<tr>
 			<td>Sharjahsat-1</td>
@@ -700,6 +705,11 @@ jradio has lots of built-in satellite decoders. Some of them have non standard d
 			<td>SPIRONE</td>
 			<td>66657</td>
 			<td>ru.r2cloud.jradio.spirone.SpironeBeacon</td>
+		</tr>
+		<tr>
+			<td>TIANQI-17, TIANQI-23, TIANQI-30, TIANQI-34</td>
+			<td>64059, 57794, 61196, 62366</td>
+			<td>ru.r2cloud.jradio.tianqi.TianqiBeacon</td>
 		</tr>
 	</tbody>
 </table>

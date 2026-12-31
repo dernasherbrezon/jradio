@@ -4,7 +4,7 @@ import java.io.IOException;
 
 import ru.r2cloud.jradio.util.LittleEndianDataInputStream;
 
-public class FossaSatTelemetry {
+public class FossaSat2e27Telemetry {
 
 	private int unknown1;
 	private long gpsTime;
@@ -20,11 +20,11 @@ public class FossaSatTelemetry {
 	private byte temperatureSband;
 	private int batteryBus;
 
-	public FossaSatTelemetry() {
+	public FossaSat2e27Telemetry() {
 		// do nothing
 	}
 
-	public FossaSatTelemetry(LittleEndianDataInputStream dis) throws IOException {
+	public FossaSat2e27Telemetry(LittleEndianDataInputStream dis) throws IOException {
 		unknown1 = dis.readUnsignedByte();
 		gpsTime = dis.readUnsignedInt();
 		unknown2 = dis.readUnsignedShort();

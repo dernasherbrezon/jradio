@@ -1,0 +1,24 @@
+{
+  "callsign": "FO026",
+  "frameType": 1,
+  "timestamp": 1798584699,
+  "telemetry": {
+    "unknown1": 255,
+    "gpsTime": 1836273969,
+    "unknown2": 0,
+    "unknown3": 1,
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "temperatureObc": 24,
+    "temperatureAdcs": 25,
+    "temperature": 22,
+    "temperatureMppt": 20
+  },
+  "unknown": [
+    24
+  ],
+  "beginSample": 0,
+  "beginMillis": 0,
+  "endSample": 0
+}
