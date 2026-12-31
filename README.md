@@ -707,8 +707,8 @@ jradio has lots of built-in satellite decoders. Some of them have non standard d
 			<td>ru.r2cloud.jradio.spirone.SpironeBeacon</td>
 		</tr>
 		<tr>
-			<td>TIANQI-17, TIANQI-23, TIANQI-30, TIANQI-34</td>
-			<td>64059, 57794, 61196, 62366</td>
+			<td>TIANQI-17, TIANQI-23, TIANQI-26, TIANQI-30, TIANQI-34</td>
+			<td>64059, 57794, 59910, 61196, 62366</td>
 			<td>ru.r2cloud.jradio.tianqi.TianqiBeacon</td>
 		</tr>
 	</tbody>

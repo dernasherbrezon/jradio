@@ -23,12 +23,24 @@ public class TianqiBeacon extends Beacon {
 	// 2018-01-01T00:00:00Z
 	private static final long EPOCH_MILLIS = 1514764800000L;
 
+	private byte[] payload;
+
 	@Override
 	public void readBeacon(byte[] data) throws IOException, UncorrectableException {
+		try {
+			readBeaconInternal(data);
+		} catch (IOException e) {
+			// in case of completely unknown beacon
+			payload = new byte[data.length];
+			System.arraycopy(data, 0, payload, 0, data.length);
+		}
+	}
+
+	private void readBeaconInternal(byte[] data) throws IOException {
 		DataInputStream dis = new DataInputStream(new ByteArrayInputStream(data));
 		frameType = dis.readUnsignedByte();
-		if (frameType == TYPE_ORBIT) {
-			// the upper 4 bits are always 0xF and the lower 6 bits are always 0
+		if (frameType == TYPE_ORBIT && data.length > 1 && (data[1] & 0xF0) == 0xF0) {
+			// the lower 6 bits are always 0
 			counter = (dis.readUnsignedShort() & 0x0FFF) >> 6;
 			timestamp = readDate(dis);
 			satelliteId = dis.readUnsignedByte();
@@ -89,6 +101,14 @@ public class TianqiBeacon extends Beacon {
 
 	public void setOrbit(TianqiOrbit orbit) {
 		this.orbit = orbit;
+	}
+
+	public byte[] getPayload() {
+		return payload;
+	}
+
+	public void setPayload(byte[] payload) {
+		this.payload = payload;
 	}
 
 }

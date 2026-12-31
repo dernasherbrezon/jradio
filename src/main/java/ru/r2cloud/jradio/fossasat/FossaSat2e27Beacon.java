@@ -11,8 +11,7 @@ import ru.r2cloud.jradio.fec.ccsds.UncorrectableException;
 import ru.r2cloud.jradio.util.LittleEndianDataInputStream;
 
 /**
- * FOSSASat-2E beacon. The format is not published and was reverse-engineered
- * from received frames, hence some of the fields are unknown.
+ * FOSSASat-2E beacon. The format is not published and was reverse-engineered from received frames, hence some of the fields are unknown.
  */
 public class FossaSat2e27Beacon extends Beacon {
 
@@ -25,8 +24,20 @@ public class FossaSat2e27Beacon extends Beacon {
 	public static final int TYPE_TELEMETRY = 0x01;
 	public static final int TYPE_ORBITS = 0x03;
 
+	private byte[] payload;
+
 	@Override
 	public void readBeacon(byte[] data) throws IOException, UncorrectableException {
+		try {
+			readBeaconInternal(data);
+		} catch (IOException e) {
+			// in case of completely unknown beacon
+			payload = new byte[data.length];
+			System.arraycopy(data, 0, payload, 0, data.length);
+		}
+	}
+
+	private void readBeaconInternal(byte[] data) throws IOException {
 		LittleEndianDataInputStream dis = new LittleEndianDataInputStream(new DataInputStream(new ByteArrayInputStream(data)));
 		callsign = dis.readString(5);
 		frameType = dis.readUnsignedByte();
@@ -80,6 +91,14 @@ public class FossaSat2e27Beacon extends Beacon {
 
 	public void setOrbits(List<FossaSatOrbit> orbits) {
 		this.orbits = orbits;
+	}
+
+	public byte[] getPayload() {
+		return payload;
+	}
+
+	public void setPayload(byte[] payload) {
+		this.payload = payload;
 	}
 
 }

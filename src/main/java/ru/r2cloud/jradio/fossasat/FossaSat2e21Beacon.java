@@ -20,8 +20,20 @@ public class FossaSat2e21Beacon extends Beacon {
 
 	public static final int TYPE_TELEMETRY = 0x01;
 
+	private byte[] payload;
+
 	@Override
 	public void readBeacon(byte[] data) throws IOException, UncorrectableException {
+		try {
+			readBeaconInternal(data);
+		} catch (IOException e) {
+			// in case of completely unknown beacon
+			payload = new byte[data.length];
+			System.arraycopy(data, 0, payload, 0, data.length);
+		}
+	}
+
+	private void readBeaconInternal(byte[] data) throws IOException {
 		LittleEndianDataInputStream dis = new LittleEndianDataInputStream(new DataInputStream(new ByteArrayInputStream(data)));
 		callsign = dis.readString(5);
 		frameType = dis.readUnsignedByte();
@@ -61,6 +73,14 @@ public class FossaSat2e21Beacon extends Beacon {
 
 	public void setTelemetry(FossaSat2e21Telemetry telemetry) {
 		this.telemetry = telemetry;
+	}
+	
+	public byte[] getPayload() {
+		return payload;
+	}
+	
+	public void setPayload(byte[] payload) {
+		this.payload = payload;
 	}
 
 }

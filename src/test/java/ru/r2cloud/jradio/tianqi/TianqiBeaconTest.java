@@ -34,6 +34,13 @@ public class TianqiBeaconTest {
 	}
 
 	@Test
+	public void testShort() throws Exception {
+		TianqiBeacon result = new TianqiBeacon();
+		result.readBeacon(ViterbiTest.hexStringToByteArray("EBA7C0002A8948002A8950002A895419"));
+		AssertJson.assertObjectsEqual("TianqiBeaconShort.json", result);
+	}
+
+	@Test
 	public void testPojo() {
 		assertThat(TianqiBeacon.class, allOf(hasValidBeanConstructor(), hasValidGettersAndSetters()));
 		assertThat(TianqiOrbit.class, allOf(hasValidBeanConstructor(), hasValidGettersAndSetters()));
