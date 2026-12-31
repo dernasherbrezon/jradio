@@ -13,7 +13,7 @@
   },
   "simpleBeacon": {
     "firmwareVersion": 2,
-    "satelliteTime": "Dec 26, 2026, 10:47:08 PM",
+    "satelliteTime": 1798325228000,
     "positioningFlag": "TLE",
     "positionX": 0,
     "positionY": 0,

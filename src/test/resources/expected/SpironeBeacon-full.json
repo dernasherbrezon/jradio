@@ -64,7 +64,7 @@
     "totalTxDataVolume": 297842469,
     "totalRxDataVolume": 150834225,
     "firmwareVersion": 2,
-    "satelliteTime": "Dec 26, 2026, 10:46:28 PM",
+    "satelliteTime": 1798325188000,
     "positioningFlag": "TLE",
     "positionX": 0,
     "positionY": 0,

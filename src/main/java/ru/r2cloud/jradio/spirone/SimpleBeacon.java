@@ -3,14 +3,13 @@ package ru.r2cloud.jradio.spirone;
 import java.io.DataInputStream;
 import java.io.IOException;
 import java.util.Calendar;
-import java.util.Date;
 import java.util.GregorianCalendar;
 import java.util.TimeZone;
 
 public class SimpleBeacon {
 
 	private int firmwareVersion;
-	private Date satelliteTime;
+	private long satelliteTime;
 	private PositioningFlag positioningFlag;
 	private int positionX;
 	private int positionY;
@@ -39,7 +38,7 @@ public class SimpleBeacon {
 		batteryVoltage = dis.readUnsignedShort();
 	}
 
-	private static Date readTime(DataInputStream dis) throws IOException {
+	private static long readTime(DataInputStream dis) throws IOException {
 		int year = 2000 + dis.readUnsignedByte();
 		int month = dis.readUnsignedByte();
 		int day = dis.readUnsignedByte();
@@ -49,7 +48,7 @@ public class SimpleBeacon {
 		Calendar calendar = new GregorianCalendar(TimeZone.getTimeZone("UTC"));
 		calendar.clear();
 		calendar.set(year, month - 1, day, hour, minute, second);
-		return calendar.getTime();
+		return calendar.getTimeInMillis();
 	}
 
 	public int getFirmwareVersion() {
@@ -60,11 +59,11 @@ public class SimpleBeacon {
 		this.firmwareVersion = firmwareVersion;
 	}
 
-	public Date getSatelliteTime() {
+	public long getSatelliteTime() {
 		return satelliteTime;
 	}
 
-	public void setSatelliteTime(Date satelliteTime) {
+	public void setSatelliteTime(long satelliteTime) {
 		this.satelliteTime = satelliteTime;
 	}
 
