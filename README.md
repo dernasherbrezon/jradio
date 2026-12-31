@@ -567,6 +567,11 @@ jradio has lots of built-in satellite decoders. Some of them have non standard d
 			<td>ru.r2cloud.jradio.rs18s.Rs18sBeacon</td>
 		</tr>
 		<tr>
+			<td>FOSSASAT-2E</td>
+			<td>62676</td>
+			<td>ru.r2cloud.jradio.fossasat.FossaSatBeacon</td>
+		</tr>
+		<tr>
 			<td>Sharjahsat-1</td>
 			<td>55104</td>
 			<td>ru.r2cloud.jradio.sharjahsat.Sharjahsat1Beacon and images via ru.r2cloud.jradio.sharjahsat.Sharjahsat1PictureDecoder</td>

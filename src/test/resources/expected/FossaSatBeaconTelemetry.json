@@ -1,0 +1,35 @@
+{
+  "callsign": "FO027",
+  "frameType": 1,
+  "timestamp": 1798584889,
+  "unknown": [
+    -1,
+    11,
+    11,
+    124,
+    -81,
+    -8,
+    -14,
+    -22,
+    -92,
+    4
+  ],
+  "beginSample": 0,
+  "beginMillis": 0,
+  "endSample": 0,
+  "telemetry": {
+    "unknown1": 255,
+    "gpsTime": 1798584887,
+    "unknown2": 990,
+    "unknown3": 1,
+    "x": -405450897,
+    "y": 513439332,
+    "z": -239278936,
+    "temperatureObc": 10,
+    "temperatureAdcs": 10,
+    "temperature": 8,
+    "temperatureEps": 12,
+    "temperatureSband": 20,
+    "batteryBus": 16763
+  }
+}
