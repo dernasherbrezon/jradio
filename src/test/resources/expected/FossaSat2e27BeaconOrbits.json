@@ -2,33 +2,12 @@
   "callsign": "FO019",
   "frameType": 3,
   "timestamp": 1798109542,
-  "unknown": [
-    -55,
-    9,
-    0,
-    0
-  ],
   "beginSample": 0,
   "beginMillis": 0,
   "endSample": 0,
   "orbits": [
     {
-      "unknown1": [
-        1,
-        -128,
-        0
-      ],
       "epochYear": 2026,
-      "unknown2": [
-        -27,
-        -38,
-        -16,
-        -73,
-        50,
-        49,
-        11,
-        56
-      ],
       "inclination": 97.38,
       "raan": 72.01,
       "eccentricity": 0.0006158,
@@ -37,22 +16,7 @@
       "meanMotion": 15.220138
     },
     {
-      "unknown1": [
-        3,
-        4,
-        0
-      ],
       "epochYear": 2026,
-      "unknown2": [
-        -51,
-        127,
-        78,
-        -72,
-        -56,
-        104,
-        88,
-        56
-      ],
       "inclination": 97.47,
       "raan": 110.49,
       "eccentricity": 0.0002868,
@@ -61,22 +25,7 @@
       "meanMotion": 15.208312
     },
     {
-      "unknown1": [
-        0,
-        -128,
-        0
-      ],
       "epochYear": 2026,
-      "unknown2": [
-        123,
-        32,
-        85,
-        -72,
-        86,
-        -70,
-        69,
-        56
-      ],
       "inclination": 97.38,
       "raan": 72.82,
       "eccentricity": 0.0006832,

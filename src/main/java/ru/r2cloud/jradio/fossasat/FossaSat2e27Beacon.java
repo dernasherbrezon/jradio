@@ -21,7 +21,6 @@ public class FossaSat2e27Beacon extends Beacon {
 	private long timestamp;
 	private FossaSat2e27Telemetry telemetry;
 	private List<FossaSatOrbit> orbits;
-	private byte[] unknown;
 
 	public static final int TYPE_TELEMETRY = 0x01;
 	public static final int TYPE_ORBITS = 0x03;
@@ -41,8 +40,6 @@ public class FossaSat2e27Beacon extends Beacon {
 				orbits.add(new FossaSatOrbit(dis));
 			}
 		}
-		unknown = new byte[dis.available()];
-		dis.readFully(unknown);
 	}
 
 	public String getCallsign() {
@@ -83,14 +80,6 @@ public class FossaSat2e27Beacon extends Beacon {
 
 	public void setOrbits(List<FossaSatOrbit> orbits) {
 		this.orbits = orbits;
-	}
-
-	public byte[] getUnknown() {
-		return unknown;
-	}
-
-	public void setUnknown(byte[] unknown) {
-		this.unknown = unknown;
 	}
 
 }

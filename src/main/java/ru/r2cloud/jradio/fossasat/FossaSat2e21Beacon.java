@@ -9,8 +9,7 @@ import ru.r2cloud.jradio.fec.ccsds.UncorrectableException;
 import ru.r2cloud.jradio.util.LittleEndianDataInputStream;
 
 /**
- * FOSSASat-2E21 beacon. The format is not published and was reverse-engineered
- * from received frames, hence some of the fields are unknown.
+ * FOSSASat-2E21 beacon. The format is not published and was reverse-engineered from received frames, hence some of the fields are unknown.
  */
 public class FossaSat2e21Beacon extends Beacon {
 
@@ -18,7 +17,6 @@ public class FossaSat2e21Beacon extends Beacon {
 	private int frameType;
 	private long timestamp;
 	private FossaSat2e21Telemetry telemetry;
-	private byte[] unknown;
 
 	public static final int TYPE_TELEMETRY = 0x01;
 
@@ -31,8 +29,6 @@ public class FossaSat2e21Beacon extends Beacon {
 		if (frameType == TYPE_TELEMETRY) {
 			telemetry = new FossaSat2e21Telemetry(dis);
 		}
-		unknown = new byte[dis.available()];
-		dis.readFully(unknown);
 	}
 
 	public String getCallsign() {
@@ -65,14 +61,6 @@ public class FossaSat2e21Beacon extends Beacon {
 
 	public void setTelemetry(FossaSat2e21Telemetry telemetry) {
 		this.telemetry = telemetry;
-	}
-
-	public byte[] getUnknown() {
-		return unknown;
-	}
-
-	public void setUnknown(byte[] unknown) {
-		this.unknown = unknown;
 	}
 
 }

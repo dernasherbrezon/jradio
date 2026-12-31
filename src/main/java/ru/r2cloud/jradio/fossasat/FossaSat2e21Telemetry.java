@@ -6,10 +6,7 @@ import ru.r2cloud.jradio.util.LittleEndianDataInputStream;
 
 public class FossaSat2e21Telemetry {
 
-	private int unknown1;
 	private long gpsTime;
-	private int unknown2;
-	private int unknown3;
 	private int x;
 	private int y;
 	private int z;
@@ -23,10 +20,9 @@ public class FossaSat2e21Telemetry {
 	}
 
 	public FossaSat2e21Telemetry(LittleEndianDataInputStream dis) throws IOException {
-		unknown1 = dis.readUnsignedByte();
+		dis.skipBytes(1);
 		gpsTime = dis.readUnsignedInt();
-		unknown2 = dis.readUnsignedShort();
-		unknown3 = dis.readUnsignedByte();
+		dis.skipBytes(3);
 		// ECEF, centimeters
 		x = dis.readInt();
 		y = dis.readInt();
@@ -38,36 +34,12 @@ public class FossaSat2e21Telemetry {
 		temperatureMppt = dis.readByte();
 	}
 
-	public int getUnknown1() {
-		return unknown1;
-	}
-
-	public void setUnknown1(int unknown1) {
-		this.unknown1 = unknown1;
-	}
-
 	public long getGpsTime() {
 		return gpsTime;
 	}
 
 	public void setGpsTime(long gpsTime) {
 		this.gpsTime = gpsTime;
-	}
-
-	public int getUnknown2() {
-		return unknown2;
-	}
-
-	public void setUnknown2(int unknown2) {
-		this.unknown2 = unknown2;
-	}
-
-	public int getUnknown3() {
-		return unknown3;
-	}
-
-	public void setUnknown3(int unknown3) {
-		this.unknown3 = unknown3;
 	}
 
 	public int getX() {

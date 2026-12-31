@@ -40,4 +40,9 @@ public class FossaSat2e21BeaconTest {
 		AssertJson.assertObjectsEqual("FossaSat2e21Beacon2e26.json", result);
 	}
 
+	@Test
+	public void testPojo() {
+		assertThat(FossaSat2e21Beacon.class, allOf(hasValidBeanConstructor(), hasValidGettersAndSetters()));
+		assertThat(FossaSat2e21Telemetry.class, allOf(hasValidBeanConstructor(), hasValidGettersAndSetters()));
+	}
 }

@@ -3,10 +3,7 @@
   "frameType": 1,
   "timestamp": 1798579171,
   "telemetry": {
-    "unknown1": 255,
     "gpsTime": 1836273904,
-    "unknown2": 0,
-    "unknown3": 0,
     "x": 0,
     "y": 0,
     "z": 0,
@@ -15,9 +12,6 @@
     "temperature": 2,
     "temperatureMppt": 6
   },
-  "unknown": [
-    -110
-  ],
   "beginSample": 0,
   "beginMillis": 0,
   "endSample": 0

@@ -6,9 +6,7 @@ import ru.r2cloud.jradio.util.LittleEndianDataInputStream;
 
 public class FossaSatOrbit {
 
-	private byte[] unknown1;
 	private int epochYear;
-	private byte[] unknown2;
 	private double inclination;
 	private double raan;
 	private double eccentricity;
@@ -21,11 +19,9 @@ public class FossaSatOrbit {
 	}
 
 	public FossaSatOrbit(LittleEndianDataInputStream dis) throws IOException {
-		unknown1 = new byte[3];
-		dis.readFully(unknown1);
+		dis.skipBytes(3);
 		epochYear = 2000 + dis.readUnsignedByte();
-		unknown2 = new byte[8];
-		dis.readFully(unknown2);
+		dis.skipBytes(8);
 		inclination = dis.readUnsignedShort() / 100.0;
 		raan = dis.readUnsignedShort() / 100.0;
 		eccentricity = dis.readUnsignedInt() / 1e7;
@@ -34,28 +30,12 @@ public class FossaSatOrbit {
 		meanMotion = dis.readFloat();
 	}
 
-	public byte[] getUnknown1() {
-		return unknown1;
-	}
-
-	public void setUnknown1(byte[] unknown1) {
-		this.unknown1 = unknown1;
-	}
-
 	public int getEpochYear() {
 		return epochYear;
 	}
 
 	public void setEpochYear(int epochYear) {
 		this.epochYear = epochYear;
-	}
-
-	public byte[] getUnknown2() {
-		return unknown2;
-	}
-
-	public void setUnknown2(byte[] unknown2) {
-		this.unknown2 = unknown2;
 	}
 
 	public double getInclination() {
