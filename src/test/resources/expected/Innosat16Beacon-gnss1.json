@@ -1,0 +1,32 @@
+{
+  "dataHeader": {
+    "packetId": 38929,
+    "packetSize": 70,
+    "packetInfo": 53,
+    "cmd": 17085
+  },
+  "gnss1": {
+    "timestamp": 1798688262502,
+    "x": -3248604.5,
+    "y": 853397.06,
+    "z": 5976878.0,
+    "vx": -5690.775,
+    "vy": 3571.741,
+    "vz": -3602.8428,
+    "value1": -0.44563177,
+    "value2": -0.80170363,
+    "value3": 0.35905424,
+    "value4": -0.17252155,
+    "value5": 229,
+    "value6": 146,
+    "value7": 247,
+    "value8": 181,
+    "value9": 31813,
+    "value10": -1.02744515E20,
+    "value11": 2.96557E-40,
+    "value12": 0.0
+  },
+  "beginSample": 0,
+  "beginMillis": 0,
+  "endSample": 0
+}

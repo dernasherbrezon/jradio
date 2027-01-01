@@ -1,0 +1,74 @@
+{
+  "telemetry": {
+    "beaconId": 1,
+    "eps1": {
+      "mode": "SAFE",
+      "consumptionCurrent": 769,
+      "solarCellsCurrent": 663,
+      "cellVoltageFull": 12478,
+      "batteryTemperature": 31,
+      "temperatureSpYPos": 80,
+      "temperatureSpYNeg": 88,
+      "temperatureSpXPos": -10,
+      "temperatureSpXNeg": 6,
+      "systemsStatus": 35130,
+      "bootCount": 213
+    },
+    "eps2": {
+      "mode": "SAFE",
+      "consumptionCurrent": 860,
+      "solarCellsCurrent": 709,
+      "cellVoltageFull": 12475,
+      "batteryTemperature": 31,
+      "temperatureSpYPos": 127,
+      "temperatureSpYNeg": 127,
+      "temperatureSpXPos": 127,
+      "temperatureSpXNeg": 127,
+      "systemsStatus": 35130,
+      "bootCount": 150
+    },
+    "adcs": {
+      "mtMode": 0,
+      "rmMode": 0,
+      "kfMode": 0,
+      "filterResetCount": 0,
+      "sensorsState": 0,
+      "flywheelState": 0
+    },
+    "comm": {
+      "type": 11,
+      "vbusVoltage": 12318,
+      "bootCount": 805,
+      "rssi": -8,
+      "rssiMinimal": 127,
+      "receivedValidPackets": 0,
+      "receivedInvalidPackets": 0,
+      "sentPackets": 76,
+      "status": "MODE_CORRECT",
+      "mode": 0,
+      "ampTemperature": 20,
+      "reserved1": 0,
+      "reserved2": 0
+    }
+  },
+  "header": {
+    "destinationAddress": {
+      "callsign": "BEACON",
+      "ssid": 0,
+      "extensionBit": 0
+    },
+    "sourceAddress": {
+      "callsign": "RS92S7",
+      "ssid": 0,
+      "extensionBit": 1
+    },
+    "frameType": "U",
+    "sendSequenceNumber": 0,
+    "receiveSequenceNumber": 0,
+    "uControlType": "UI",
+    "pid": 240
+  },
+  "beginSample": 0,
+  "beginMillis": 0,
+  "endSample": 0
+}

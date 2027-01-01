@@ -711,6 +711,11 @@ jradio has lots of built-in satellite decoders. Some of them have non standard d
 			<td>64059, 57794, 59910, 61196, 62366</td>
 			<td>ru.r2cloud.jradio.tianqi.TianqiBeacon</td>
 		</tr>
+		<tr>
+			<td>InnoSat16</td>
+			<td>64878</td>
+			<td>ru.r2cloud.jradio.innosat16.Innosat16Beacon</td>
+		</tr>
 	</tbody>
 </table>
   
