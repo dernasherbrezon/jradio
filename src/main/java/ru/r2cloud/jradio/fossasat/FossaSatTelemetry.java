@@ -16,7 +16,7 @@ public class FossaSatTelemetry {
 	private byte temperatureObc;
 	private byte temperatureAdcs;
 	private byte temperature;
-	// FOSSASat-2E18, 2E20, 2E21, 2E22, 2E26
+	// FOSSASat-2E18, 2E20, 2E21, 2E22, 2E23, 2E26
 	private Byte temperatureMppt;
 	// FOSSASat-2E19, 2E27
 	private Byte temperatureEps;
