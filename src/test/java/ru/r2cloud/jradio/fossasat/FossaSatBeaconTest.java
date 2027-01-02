@@ -58,6 +58,13 @@ public class FossaSatBeaconTest {
 	}
 
 	@Test
+	public void test2e25() throws Exception {
+		FossaSatBeacon result = new FossaSatBeacon();
+		result.readBeacon(ViterbiTest.hexStringToByteArray("464F30323501C0D4366BFFBCD4366B000001000000000000000000000000191818161D"));
+		AssertJson.assertObjectsEqual("FossaSatBeacon2e25.json", result);
+	}
+
+	@Test
 	public void testTelemetry2e27() throws Exception {
 		FossaSatBeacon result = new FossaSatBeacon();
 		result.readBeacon(ViterbiTest.hexStringToByteArray("464F30323701393A346BFF373A346BDE03016F4FD5E764769A1EA8E4BCF10A0A080C147B41FF0B0B7CAFF8F2EAA404"));

@@ -50,6 +50,7 @@ public class FossaSatBeacon extends Beacon {
 			case "FO021":
 			case "FO022":
 			case "FO023":
+			case "FO025":
 			case "FO026":
 				telemetry = FossaSatTelemetry.read2e21(dis);
 				break;
