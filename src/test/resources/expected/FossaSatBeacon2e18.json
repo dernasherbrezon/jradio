@@ -1,0 +1,18 @@
+{
+  "callsign": "FO018",
+  "frameType": 1,
+  "timestamp": 1798756047,
+  "telemetry": {
+    "gpsTime": 943920000,
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "temperatureObc": 12,
+    "temperatureAdcs": 6,
+    "temperature": 3,
+    "temperatureMppt": 12
+  },
+  "beginSample": 0,
+  "beginMillis": 0,
+  "endSample": 0
+}

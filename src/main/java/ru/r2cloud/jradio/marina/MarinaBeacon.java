@@ -32,7 +32,6 @@ public class MarinaBeacon extends Ax25Beacon {
 		byte[] payload = new byte[dis.available()];
 		dis.readFully(payload);
 		String text = new String(payload, StandardCharsets.US_ASCII).trim();
-//		System.out.println(text);
 		AddressSubfield repeater = getHeader().getRepeaterAddress();
 		// digipeated frames contain user's text, not telemetry
 		if (repeater != null && repeater.getCallsign().startsWith(DIGIPEATER_PREFIX)) {

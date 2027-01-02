@@ -10,15 +10,12 @@ import ru.r2cloud.jradio.Beacon;
 import ru.r2cloud.jradio.fec.ccsds.UncorrectableException;
 import ru.r2cloud.jradio.util.LittleEndianDataInputStream;
 
-/**
- * FOSSASat-2E beacon. The format is not published and was reverse-engineered from received frames, hence some of the fields are unknown.
- */
-public class FossaSat2e27Beacon extends Beacon {
+public class FossaSatBeacon extends Beacon {
 
 	private String callsign;
 	private int frameType;
 	private long timestamp;
-	private FossaSat2e27Telemetry telemetry;
+	private FossaSatTelemetry telemetry;
 	private List<FossaSatOrbit> orbits;
 
 	public static final int TYPE_TELEMETRY = 0x01;
@@ -43,7 +40,21 @@ public class FossaSat2e27Beacon extends Beacon {
 		frameType = dis.readUnsignedByte();
 		timestamp = dis.readUnsignedInt();
 		if (frameType == TYPE_TELEMETRY) {
-			telemetry = new FossaSat2e27Telemetry(dis);
+			switch (callsign) {
+			case "FO019":
+			case "FO027":
+				telemetry = FossaSatTelemetry.read2e27(dis);
+				break;
+			case "FO018":
+			case "FO020":
+			case "FO021":
+			case "FO026":
+				telemetry = FossaSatTelemetry.read2e21(dis);
+				break;
+			default:
+				payload = data.clone();
+				break;
+			}
 		} else if (frameType == TYPE_ORBITS) {
 			int count = dis.readUnsignedByte();
 			orbits = new ArrayList<>(count);
@@ -77,11 +88,11 @@ public class FossaSat2e27Beacon extends Beacon {
 		this.timestamp = timestamp;
 	}
 
-	public FossaSat2e27Telemetry getTelemetry() {
+	public FossaSatTelemetry getTelemetry() {
 		return telemetry;
 	}
 
-	public void setTelemetry(FossaSat2e27Telemetry telemetry) {
+	public void setTelemetry(FossaSatTelemetry telemetry) {
 		this.telemetry = telemetry;
 	}
 

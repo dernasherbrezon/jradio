@@ -4,7 +4,10 @@ import java.io.IOException;
 
 import ru.r2cloud.jradio.util.LittleEndianDataInputStream;
 
-public class FossaSat2e27Telemetry {
+/**
+ * Telemetry of FOSSASat-2E satellites. There are two layouts, which share the leading fields. Fields missing from a layout are null.
+ */
+public class FossaSatTelemetry {
 
 	private long gpsTime;
 	private int x;
@@ -13,15 +16,34 @@ public class FossaSat2e27Telemetry {
 	private byte temperatureObc;
 	private byte temperatureAdcs;
 	private byte temperature;
-	private byte temperatureEps;
-	private byte temperatureSband;
-	private int batteryBus;
+	// FOSSASat-2E18, 2E20, 2E21, 2E26
+	private Byte temperatureMppt;
+	// FOSSASat-2E19, 2E27
+	private Byte temperatureEps;
+	private Byte temperatureSband;
+	private Integer batteryBus;
 
-	public FossaSat2e27Telemetry() {
+	public FossaSatTelemetry() {
 		// do nothing
 	}
 
-	public FossaSat2e27Telemetry(LittleEndianDataInputStream dis) throws IOException {
+	public static FossaSatTelemetry read2e21(LittleEndianDataInputStream dis) throws IOException {
+		FossaSatTelemetry result = new FossaSatTelemetry();
+		result.readCommon(dis);
+		result.temperatureMppt = dis.readByte();
+		return result;
+	}
+
+	public static FossaSatTelemetry read2e27(LittleEndianDataInputStream dis) throws IOException {
+		FossaSatTelemetry result = new FossaSatTelemetry();
+		result.readCommon(dis);
+		result.temperatureEps = dis.readByte();
+		result.temperatureSband = dis.readByte();
+		result.batteryBus = dis.readUnsignedShort();
+		return result;
+	}
+
+	private void readCommon(LittleEndianDataInputStream dis) throws IOException {
 		dis.skipBytes(1);
 		gpsTime = dis.readUnsignedInt();
 		dis.skipBytes(3);
@@ -33,9 +55,6 @@ public class FossaSat2e27Telemetry {
 		temperatureAdcs = dis.readByte();
 		// not labeled on the official website
 		temperature = dis.readByte();
-		temperatureEps = dis.readByte();
-		temperatureSband = dis.readByte();
-		batteryBus = dis.readUnsignedShort();
 	}
 
 	public long getGpsTime() {
@@ -94,27 +113,35 @@ public class FossaSat2e27Telemetry {
 		this.temperature = temperature;
 	}
 
-	public byte getTemperatureEps() {
+	public Byte getTemperatureMppt() {
+		return temperatureMppt;
+	}
+
+	public void setTemperatureMppt(Byte temperatureMppt) {
+		this.temperatureMppt = temperatureMppt;
+	}
+
+	public Byte getTemperatureEps() {
 		return temperatureEps;
 	}
 
-	public void setTemperatureEps(byte temperatureEps) {
+	public void setTemperatureEps(Byte temperatureEps) {
 		this.temperatureEps = temperatureEps;
 	}
 
-	public byte getTemperatureSband() {
+	public Byte getTemperatureSband() {
 		return temperatureSband;
 	}
 
-	public void setTemperatureSband(byte temperatureSband) {
+	public void setTemperatureSband(Byte temperatureSband) {
 		this.temperatureSband = temperatureSband;
 	}
 
-	public int getBatteryBus() {
+	public Integer getBatteryBus() {
 		return batteryBus;
 	}
 
-	public void setBatteryBus(int batteryBus) {
+	public void setBatteryBus(Integer batteryBus) {
 		this.batteryBus = batteryBus;
 	}
 
